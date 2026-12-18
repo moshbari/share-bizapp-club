@@ -7311,7 +7311,7 @@ app.get('/support', (req, res) => {
     <h3>I forgot my password</h3>
     <p>On the Login screen, tap "Forgot password?" — we send a reset link to your email that's valid for 24 hours.</p>
     <h3>Can I use this on the web instead of the app?</h3>
-    <p>Yes. The same account works on <a href="/">share.bizapp.club</a> in any browser.</p>
+    <p>Yes. The same account works on <a href="/">share.99dfy.com</a> in any browser.</p>
     <h2>Still stuck?</h2>
     <p>Email <a href="mailto:${escHtml(SUPPORT_EMAIL)}">${escHtml(SUPPORT_EMAIL)}</a>. Replies usually come within one business day.</p>
   `));
